@@ -618,14 +618,14 @@ function Location() {
           <div className="flex items-start gap-3">
             <KeyIcon className="mt-1 h-5 w-5 shrink-0 text-secondary" />
             <div>
-              <p className="font-semibold text-primary">Horario de acceso</p>
+              <p className="font-semibold text-primary">Horario de acceso a tu bodega</p>
               <p className="text-muted">24 horas, 7 días a la semana. Entra cuando lo necesites.</p>
             </div>
           </div>
           <div className="flex items-start gap-3">
             <ClockIcon className="mt-1 h-5 w-5 shrink-0 text-secondary" />
             <div>
-              <p className="font-semibold text-primary">Atención a clientes por whatsapp</p>
+              <p className="font-semibold text-primary">Atención por WhatsApp:</p>
               <p className="text-muted">Lunes a viernes: 9:00 – 18:00 hrs</p>
               <p className="text-muted">Sábado: 10:00 – 14:00 hrs</p>
               <p className="text-muted">Domingo: sin atención</p>
