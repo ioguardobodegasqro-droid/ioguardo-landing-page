@@ -35,7 +35,7 @@ const benefits = [
   {
     title: "Flexibilidad de Espacios",
     description:
-      "Desde lockers de 3 m² hasta bodegas de 22.5 m². Plazos desde 3 meses con opción de cambiar de tamaño.",
+      "Desde lockers de 3 m² hasta bodegas de 22.5 m².",
     icon: ResizeIcon,
   },
   {
